@@ -1,0 +1,33 @@
+{
+  "name": "associated-vision-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP bridge for Associated Vision (432+ global market tickers, OHLCV candles, RU/EN news, and 3D geo-radar).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "associated-vision-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "finance",
+    "market-data",
+    "stocks",
+    "crypto",
+    "geopolitics",
+    "associated-vision"
+  ],
+  "homepage": "https://associatedvision.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yashkaqauqau/associatedvision.git"
+  }
+}

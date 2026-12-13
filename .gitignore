@@ -1,0 +1,12 @@
+# Public repository tracks ONLY the Associated Vision MCP CLI, examples & integration docs.
+# All website/backend source code, secrets, and runtime data stay private and local.
+*
+!.gitignore
+!LICENSE
+!README.md
+!OPEN_SOURCE_MCP.md
+!packages/
+!packages/associated-vision-mcp/
+!packages/associated-vision-mcp/**
+!examples/
+!examples/**

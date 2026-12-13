@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "associated-vision": {
+      "url": "https://associatedvision.org/api/mcp"
+    },
+    "associated-vision-stdio": {
+      "command": "node",
+      "args": ["/path/to/av-mcp.mjs", "serve"]
+    }
+  }
+}
